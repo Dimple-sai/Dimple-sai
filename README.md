@@ -1,6 +1,6 @@
 <div align="center">
 
-# Dimple Sai
+# A Dimple Sai
 
 ### AI Engineering · Full-Stack Development
 
